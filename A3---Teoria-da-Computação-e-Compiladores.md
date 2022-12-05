@@ -1,4 +1,3 @@
-# PROJETO A3 - Teoria da Computação e Compiladores
 GRUPO: Daniel Nicocelli, Felipe Dias, Karina Prandini, Gabriel Goes, Vinícius Ferreira, Letícia Sanches
 
 ## Autômato 01 - Máquina de Doces
